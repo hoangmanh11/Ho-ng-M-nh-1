@@ -1,0 +1,391 @@
+
+/* ==========================
+   1. THIẾT LẬP CHUNG
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9eef5;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* ==========================
+   2. BỐ CỤC CHÍNH
+========================== */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+
+/* ==========================
+   3. SIDEBAR
+========================== */
+
+.sidebar {
+    width: 300px;
+    min-width: 300px;
+
+    background-color: #1e293b;
+    color: white;
+
+    padding: 30px 25px;
+    border-radius: 12px;
+
+    position: sticky;
+    top: 20px;
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+
+    display: block;
+    margin: 0 auto 20px;
+
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+}
+
+.sidebar h1 {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.job {
+    text-align: center;
+    color: #93c5fd;
+    margin-bottom: 25px;
+}
+
+.sidebar hr {
+    border: none;
+    border-top: 1px solid #475569;
+    margin: 20px 0;
+}
+
+.sidebar h3 {
+    font-size: 16px;
+    color: #93c5fd;
+    margin-bottom: 12px;
+}
+
+.sidebar p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.sidebar ul {
+    padding-left: 20px;
+}
+
+.sidebar li {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.contact-btn {
+    display: block;
+    text-align: center;
+
+    background-color: #3b82f6;
+    color: white;
+
+    text-decoration: none;
+    padding: 12px;
+
+    border-radius: 6px;
+    margin-top: 25px;
+}
+
+.contact-btn:hover {
+    background-color: #2563eb;
+}
+
+
+/* ==========================
+   4. NỘI DUNG CHÍNH
+========================== */
+
+.content {
+    flex: 1;
+    min-width: 0;
+
+    background-color: white;
+    padding: 35px;
+
+    border-radius: 12px;
+}
+
+.content section {
+    margin-bottom: 45px;
+    scroll-margin-top: 20px;
+}
+
+.content h2 {
+    font-size: 23px;
+    color: #1e293b;
+
+    border-bottom: 3px solid #3b82f6;
+    padding-bottom: 10px;
+
+    margin-bottom: 20px;
+}
+
+.content p {
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+
+/* ==========================
+   5. MỤC TIÊU
+========================== */
+
+.goal-box {
+    background-color: #f1f5f9;
+
+    border-left: 4px solid #3b82f6;
+    padding: 15px 20px;
+
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.goal-box h3 {
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+
+/* ==========================
+   6. KỸ NĂNG
+========================== */
+
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill p {
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.skill-bar {
+    width: 100%;
+    height: 12px;
+
+    background-color: #e2e8f0;
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+.skill-level {
+    height: 100%;
+    background-color: #3b82f6;
+    border-radius: 10px;
+}
+
+.html {
+    width: 80%;
+}
+
+.css {
+    width: 70%;
+}
+
+.cpp {
+    width: 75%;
+}
+
+.wordpress {
+    width: 65%;
+}
+
+
+/* ==========================
+   7. HỌC TẬP
+========================== */
+
+.timeline {
+    padding: 15px 20px;
+    border-left: 3px solid #3b82f6;
+
+    background-color: #f8fafc;
+}
+
+.timeline h3 {
+    color: #1e293b;
+}
+
+.date {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+
+/* ==========================
+   8. DỰ ÁN
+========================== */
+
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.project {
+    padding: 20px;
+
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateX(5px);
+    border-color: #3b82f6;
+}
+
+.project h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.project span {
+    display: inline-block;
+
+    color: #2563eb;
+    background-color: #dbeafe;
+
+    padding: 5px 12px;
+    border-radius: 20px;
+
+    font-size: 13px;
+}
+
+
+/* ==========================
+   9. FORM LIÊN HỆ
+========================== */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    font-weight: bold;
+    margin: 10px 0 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.contact-form button {
+    margin-top: 15px;
+    padding: 12px;
+
+    background-color: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.contact-form button:hover {
+    background-color: #1e40af;
+}
+
+
+/* ==========================
+   10. FOOTER
+========================== */
+
+footer {
+    text-align: center;
+
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+
+    color: #64748b;
+    font-size: 13px;
+}
+
+
+/* ==========================
+   11. RESPONSIVE
+========================== */
+
+@media (max-width: 850px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        position: static;
+    }
+
+    .content {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .container {
+        width: 95%;
+        margin: 15px auto;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    .sidebar {
+        padding: 25px 20px;
+    }
+
+    .content h2 {
+        font-size: 20px;
+    }
+
+}
